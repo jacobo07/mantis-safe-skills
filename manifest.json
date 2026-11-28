@@ -1,0 +1,49 @@
+{
+    "upstream":  "https://github.com/google/mantis",
+    "commit":  "f21cd11ac740d84803f9bef2e7f993f9e71e9145",
+    "license":  "Apache-2.0",
+    "skills":  [
+                   "mantis-architecture",
+                   "mantis-threat-model",
+                   "mantis-plan",
+                   "mantis-researcher",
+                   "mantis-dedupe",
+                   "mantis-review",
+                   "mantis-critic",
+                   "mantis-chain"
+               ],
+    "files":  [
+                  {
+                      "path":  "skills/mantis-architecture/SKILL.md",
+                      "sha256":  "ba3bdd4da77a1a59b369c1425c64eea6e542b068ff497fa25c220af34bb0edd0"
+                  },
+                  {
+                      "path":  "skills/mantis-threat-model/SKILL.md",
+                      "sha256":  "ced15d440489566553627a6415edaec7a8d11abef2a88a7cb204c17a31ed0a59"
+                  },
+                  {
+                      "path":  "skills/mantis-plan/SKILL.md",
+                      "sha256":  "8ca2bbd05e4ceafe26411259325100965cf8f4ecdd77e6f5cc33814eff3a44e9"
+                  },
+                  {
+                      "path":  "skills/mantis-researcher/SKILL.md",
+                      "sha256":  "3f8203e26347f4ecb764d009beac741d381067beca46c2e1d26257b19291418b"
+                  },
+                  {
+                      "path":  "skills/mantis-dedupe/SKILL.md",
+                      "sha256":  "4cc3dd33a392ca62bc6685444e6f35bb626daf058c5cc727c3eef258cb5e2d29"
+                  },
+                  {
+                      "path":  "skills/mantis-review/SKILL.md",
+                      "sha256":  "3c0a274abc317cdfcb274336a85b6f75566b92258b03c60d43fcb4562e59fe6d"
+                  },
+                  {
+                      "path":  "skills/mantis-critic/SKILL.md",
+                      "sha256":  "7ac57e4e1bb72018880f8c6b68ffe04a57f13da15a8418ba8759ff81a9c5228c"
+                  },
+                  {
+                      "path":  "skills/mantis-chain/SKILL.md",
+                      "sha256":  "0705f2b167e1159a4f7acaa7dd9132c1b9104125d08c723b535f00368215e2f3"
+                  }
+              ]
+}

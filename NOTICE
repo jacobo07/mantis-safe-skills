@@ -1,0 +1,10 @@
+mantis-safe-skills
+Copyright 2026 Jacobo López-Cortijo. Licensed under the Apache License, Version 2.0.
+
+This package installs, unmodified, eight skills from Mantis
+(https://github.com/google/mantis), Copyright Google LLC, licensed under the Apache
+License, Version 2.0, at commit f21cd11ac740d84803f9bef2e7f993f9e71e9145. The installer
+downloads those files from Google's repository; this package does not redistribute them.
+
+Mantis is not an officially supported Google product. This package is not made,
+reviewed or endorsed by Google LLC or Anthropic PBC.

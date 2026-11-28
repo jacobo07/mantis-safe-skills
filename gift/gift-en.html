@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A small gift: Mantis, the safe way</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Georgia, 'Times New Roman', serif; color: #2b2622; background: #fff; }
+  .page { width: 210mm; height: 297mm; padding: 17mm 22mm 22mm; position: relative; page-break-after: always; overflow: hidden; }
+  .page:last-child { page-break-after: auto; }
+  .band { position: absolute; top: 0; left: 0; right: 0; height: 9mm; background: #e9dfd3; }
+  .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 9.5pt; letter-spacing: .12em; text-transform: uppercase; color: #8a6d52; margin: 6mm 0 3mm; }
+  h1 { font-size: 27pt; line-height: 1.15; margin: 0 0 6mm; font-weight: normal; }
+  h2 { font-size: 14pt; margin: 8mm 0 2.5mm; font-weight: bold; color: #4a3b2f; }
+  p, li { font-size: 11pt; line-height: 1.55; margin: 0 0 3mm; }
+  ul { margin: 0 0 3mm; padding-left: 5mm; }
+  .lead { font-size: 12.5pt; }
+  .box { border: 1px solid #d9cbbb; background: #faf6f1; border-radius: 3mm; padding: 5mm 6mm; margin: 5mm 0; }
+  .box p:last-child, .box ul:last-child { margin-bottom: 0; }
+  .two { display: flex; gap: 6mm; }
+  .two > div { flex: 1; }
+  .tag { display: inline-block; font-family: Arial, sans-serif; font-size: 8.5pt; padding: .6mm 2.2mm; border-radius: 2mm; margin-right: 1.5mm; }
+  .yes { background: #e3eedf; color: #35562c; }
+  .no  { background: #f3e1dc; color: #7a3a2a; }
+  code, .cmd { font-family: Consolas, 'Courier New', monospace; font-size: 9.6pt; }
+  .cmd { display: block; background: #2b2622; color: #f4ede4; padding: 3mm 4mm; border-radius: 2mm; margin: 1.5mm 0 3mm; }
+  .steps { counter-reset: s; list-style: none; padding: 0; }
+  .steps li { counter-increment: s; position: relative; padding-left: 9mm; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: .2mm; width: 6mm; height: 6mm; border-radius: 50%; background: #8a6d52; color: #fff; font-family: Arial, sans-serif; font-size: 9pt; text-align: center; line-height: 6mm; }
+  .sign { margin-top: 7mm; font-size: 12pt; }
+  .tight { padding-top: 14mm; }
+  .tight h1 { margin-bottom: 4mm; }
+  .tight p, .tight li { line-height: 1.42; margin-bottom: 2.4mm; }
+  .tight .cmd { margin: 1mm 0 2mm; padding: 2.4mm 4mm; }
+  .tight h2 { margin-top: 5mm; }
+  .tight .box { margin: 4mm 0; padding: 4mm 6mm; }
+  .tight .sign { margin-top: 4mm; }
+  .foot { position: absolute; left: 22mm; right: 22mm; bottom: 10mm; font-family: Arial, sans-serif; font-size: 7.8pt; color: #8b7f74; line-height: 1.4; }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <div class="band"></div>
+  <div class="kicker">A small gift for this community</div>
+  <h1>Google's security reviewer, inside your Claude Code, without running anything risky on your laptop</h1>
+
+  <p class="lead">Hi, I've learned a lot from people in this room, so I put this together for you. It's free, there's nothing to buy, and there's no catch. If the installer fails for you, tell me and I'll fix it for everyone.</p>
+
+  <p>Google published an open-source toolkit called <b>Mantis</b>. Its skills teach an AI agent to review a project the way a security researcher would: understand how it's built, think about how someone could attack it, look for real flaws, and argue against its own findings.</p>
+
+  <p>Mantis can also write attack code and run it to prove a bug is real. Google itself says to do that only in an isolated environment, never on a machine with sensitive data. Most of us run Claude Code on the same laptop where we keep our clients' files.</p>
+
+  <div class="box">
+    <p><b>So this package installs only the part that reads and reasons.</b> Eight of Google's 19 skills, downloaded from Google at one fixed version, every file checked against its fingerprint before anything is copied. Plus one small skill I wrote to give you a readable summary at the end.</p>
+  </div>
+
+  <div class="two">
+    <div>
+      <h2>What you get</h2>
+      <p><span class="tag yes">installed</span></p>
+      <ul>
+        <li>Maps how your project is built</li>
+        <li>Builds a threat model: who could attack, and where</li>
+        <li>Searches for real flaws, then reviews and criticises them</li>
+        <li>A summary marked <b>UNVERIFIED, NOT REPRODUCED</b>, the serious ones first</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What I left out</h2>
+      <p><span class="tag no">not installed</span></p>
+      <ul>
+        <li>The skills that write and run exploit or patch code</li>
+        <li>The ones that run scripts against your code</li>
+        <li>The ones that need Google's full setup to work</li>
+      </ul>
+      <p>If you want everything, there's a page called <code>FULL-MODE.md</code> that shows how to do it inside a locked-down container. Read it first.</p>
+    </div>
+  </div>
+
+  <div class="foot">Community package, not made or endorsed by Google or Anthropic. Mantis: github.com/google/mantis, Apache-2.0, commit f21cd11. My files are Apache-2.0 too.</div>
+</section>
+
+<section class="page tight">
+  <div class="band"></div>
+  <div class="kicker">Three minutes to set up</div>
+  <h1>How to use it</h1>
+
+  <ol class="steps">
+    <li><b>Download</b> the package (green "Code" button, then "Download ZIP") and unzip it.</li>
+    <li><b>Install.</b> On Windows, in PowerShell inside the folder:
+      <span class="cmd">powershell -ExecutionPolicy Bypass -File .\install.ps1</span>
+      On Mac, Linux or WSL: <span class="cmd">bash install.sh</span>
+      It never overwrites a folder you already have, and if anything doesn't match, it stops and installs nothing.</li>
+    <li><b>Prepare your project.</b> Work on a copy. Add <code>workspace/</code> to <code>.gitignore</code> and create an empty file <code>workspace/learnings.jsonl</code>.</li>
+    <li><b>Ask Claude Code</b>, in a new session, for the steps in order: architecture, threat-model, plan, researcher, dedupe, review, critic, and mantis-safe-summary.</li>
+    <li><b>Read</b> <code>workspace/report/safe-summary-latest.md</code>.</li>
+  </ol>
+  <p><b>What it costs.</b> I ran it end to end on a real web project of 339 files: about 25 minutes and about 400,000 tokens. Check your plan's limits before you start on something bigger.</p>
+
+  <h2>Two honest things before you start</h2>
+  <ul>
+    <li>A few steps ask Claude to write a tiny Python helper to merge files. Claude Code asks you before it runs any command. Read it before you say yes.</li>
+    <li>The findings are hypotheses, and some will be wrong. Check them with someone who knows the code before you act, and never send them to anyone as facts.</li>
+  </ul>
+  <p>To remove it all: <code>install.ps1 -Uninstall</code> or <code>bash install.sh --uninstall</code>. It only deletes what it installed and you haven't changed.</p>
+
+  <div class="box">
+    <p><b>If the installer fails for you</b>, open an issue on this package's GitHub page or send me a message here on Skool, and I'll fix it for everyone. Even if you never hire me for anything. I'll answer you myself.</p>
+    <p>One thing I won't do is judge your findings. Whether a finding is real is a question for a security specialist who knows your code.</p>
+  </div>
+
+  <p class="sign">Talk soon,<br>Jacobo López-Cortijo</p>
+
+  <div class="foot">The eight Mantis skills belong to Google (Apache-2.0); the installer downloads them from Google and does not change them. Use at your own risk: AI findings must be verified by a person.</div>
+</section>
+
+</body>
+</html>
